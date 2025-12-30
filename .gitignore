@@ -1,0 +1,10 @@
+# Maven build output
+/target/
+
+# Eclipse files
+/.classpath
+/.project
+/.settings/
+
+# Logs
+*.log
